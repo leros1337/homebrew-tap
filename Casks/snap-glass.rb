@@ -1,6 +1,6 @@
 cask "snap-glass" do
-  version "0.1.0"
-  sha256 "7d66fa82ad9b6f108167a8351efe362d523257ad3cfd3e771a58d6661624ac74"
+  version "0.1.1"
+  sha256 "abc0f9fe2af85fc562d7a5ca729fb15bfc02907b60ffb48a3552a658ed3b19e5"
 
   url "https://github.com/leros1337/snap-glass/releases/download/v#{version}/SnapGlass-#{version}.dmg"
   name "SnapGlass"
@@ -17,4 +17,3 @@ cask "snap-glass" do
     "~/Library/Preferences/dev.local.SnapGlass.plist",
   ]
 end
-
