@@ -7,7 +7,7 @@ cask "snap-glass" do
   desc "Dock and app shortcuts for macOS"
   homepage "https://github.com/leros1337/snap-glass"
 
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
   depends_on arch: :arm64
 
   app "SnapGlass.app"
