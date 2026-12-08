@@ -2,28 +2,28 @@
 class SiloAgent < Formula
   desc "SSH agent whose keys live in your iPhone's Secure Enclave"
   homepage "https://github.com/leros1337/silo"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/leros1337/silo/releases/download/agent%2Fv0.1.0/silo-agent_0.1.0_darwin_arm64.tar.gz"
-      sha256 "7b325925618582eb07ac788b62eef84b3be77557b7adcc0620b533d0ca289c05"
+      url "https://github.com/leros1337/silo/releases/download/agent%2Fv0.2.0/silo-agent_0.2.0_darwin_arm64.tar.gz"
+      sha256 "acb39ec5c18c30d28d1464ae5b4c849013ad7243b3f92163fa1a8be93fead1f3"
     end
     on_intel do
-      url "https://github.com/leros1337/silo/releases/download/agent%2Fv0.1.0/silo-agent_0.1.0_darwin_amd64.tar.gz"
-      sha256 "3f244eaaf5373ca6008e3e147861bee058e8a7567a29ff8dfaa340f5e749d900"
+      url "https://github.com/leros1337/silo/releases/download/agent%2Fv0.2.0/silo-agent_0.2.0_darwin_amd64.tar.gz"
+      sha256 "b8412c248391820d4395a8c97b242e964b08c6f5c5968a7bcbd6016431a2b644"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/leros1337/silo/releases/download/agent%2Fv0.1.0/silo-agent_0.1.0_linux_arm64.tar.gz"
-      sha256 "e4e13ae9d4595517b4e3100cd60c649d06c16c34d8a3cbf9bb8429adf9adcc45"
+      url "https://github.com/leros1337/silo/releases/download/agent%2Fv0.2.0/silo-agent_0.2.0_linux_arm64.tar.gz"
+      sha256 "d7296e1169546590e0425b7780686e95f112afda2fd69e4f46735014507826ee"
     end
     on_intel do
-      url "https://github.com/leros1337/silo/releases/download/agent%2Fv0.1.0/silo-agent_0.1.0_linux_amd64.tar.gz"
-      sha256 "bfd66e499bf4a9cf273780a695b89c722938a0e7f70237ec8a560d90adc5395c"
+      url "https://github.com/leros1337/silo/releases/download/agent%2Fv0.2.0/silo-agent_0.2.0_linux_amd64.tar.gz"
+      sha256 "c7cd1e332ad24d875af982dff6a34d6fa9a38bb146eae6d28b705635f93d6358"
     end
   end
 
