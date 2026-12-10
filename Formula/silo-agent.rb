@@ -2,33 +2,35 @@
 class SiloAgent < Formula
   desc "SSH agent whose keys live in your iPhone's Secure Enclave"
   homepage "https://github.com/leros1337/silo"
-  version "0.3.1"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/leros1337/silo/releases/download/agent%2Fv0.3.1/silo-agent_0.3.1_darwin_arm64.tar.gz"
-      sha256 "b1331c1edaf3c48769832757e226f892cc92b853ba269e3963115b464f31e04e"
+      url "https://github.com/leros1337/silo/releases/download/agent%2Fv0.4.0/silo-agent_0.4.0_darwin_arm64.tar.gz"
+      sha256 "7211f4c76dc82138b2b2940435fd46ca02fda5eea582aa7739bf3343a5ca7a80"
     end
     on_intel do
-      url "https://github.com/leros1337/silo/releases/download/agent%2Fv0.3.1/silo-agent_0.3.1_darwin_amd64.tar.gz"
-      sha256 "82bcafe9825140cf084d610139867fd7c39c3e6be3ad25478d6376337bcbb365"
+      url "https://github.com/leros1337/silo/releases/download/agent%2Fv0.4.0/silo-agent_0.4.0_darwin_amd64.tar.gz"
+      sha256 "38b0e257d0f50db9d7e85723f3a0395ae7cb133506bdd89dce40c9e3b568840e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/leros1337/silo/releases/download/agent%2Fv0.3.1/silo-agent_0.3.1_linux_arm64.tar.gz"
-      sha256 "558970e638367fa9f03b81718c294e7ac67ee16d8b3b20992bd4840764ed0a32"
+      url "https://github.com/leros1337/silo/releases/download/agent%2Fv0.4.0/silo-agent_0.4.0_linux_arm64.tar.gz"
+      sha256 "fe9afe0508a317ae63582e840c5f09e5d101c397bd323a2121692f5b7f8128e7"
     end
     on_intel do
-      url "https://github.com/leros1337/silo/releases/download/agent%2Fv0.3.1/silo-agent_0.3.1_linux_amd64.tar.gz"
-      sha256 "f23be28a712e8797d911a1ec8d3ba5fed2fe4fd05531fd2007af015174b170e0"
+      url "https://github.com/leros1337/silo/releases/download/agent%2Fv0.4.0/silo-agent_0.4.0_linux_amd64.tar.gz"
+      sha256 "e9975b0665ef76472c5b3683d38e3d8f8b96d22ff912839b0191158dfb73263c"
     end
   end
 
   def install
     bin.install "silo-agent"
+    # Desktop notifications: silo-agent finds the helper in ../libexec.
+    libexec.install "SiloAgent.app" if OS.mac?
   end
 
   def caveats
